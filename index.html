@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Prompt-to-Storyboard Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>AI Prompt-to-Storyboard Generator</h1>
+      <p class="intro">
+        Enter one video idea to generate a mock multi-scene storyboard package.
+      </p>
+
+      <section class="input-panel">
+        <label for="ideaInput">Video idea</label>
+        <textarea
+          id="ideaInput"
+          placeholder="Example: A young inventor builds a solar-powered flying bike in a crowded city."
+          rows="4"
+        ></textarea>
+        <button id="generateBtn" type="button">Generate Storyboard</button>
+      </section>
+
+      <section id="output" class="output hidden" aria-live="polite"></section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
